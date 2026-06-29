@@ -1,0 +1,27 @@
+{
+  "bin": {},
+  "pkg-build": {
+    "D:\\Desktop\\CangJie\\cangjieCicdHomework\\cangjieCicdHomework\\src": {
+      "package": "cangjieCicdHomework",
+      "isMacro": false,
+      "accessLevel": "public",
+      "timeStamp": 1782742322,
+      "dependencies": [],
+      "std-dependencies": [],
+      "testUsed": false,
+      "mockUsed": false
+    }
+  },
+  "pkg-test": {
+    "D:\\Desktop\\CangJie\\cangjieCicdHomework\\cangjieCicdHomework\\src": {
+      "package": "cangjieCicdHomework",
+      "isMacro": false,
+      "accessLevel": "public",
+      "timeStamp": 1782742322,
+      "dependencies": [],
+      "std-dependencies": [],
+      "testUsed": false,
+      "mockUsed": false
+    }
+  }
+}
